@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Alerts</title>
+</head>
+<body>
+
+<h1>Alerts</h1>
+
+<ul id="alertsList"></ul>
+
+<button onclick="window.location='dashboard.html'">Back</button>
+
+<script>
+let alerts = JSON.parse(localStorage.getItem("alerts")) || [];
+
+let list = document.getElementById("alertsList");
+
+alerts.forEach(a=>{
+    let li = document.createElement("li");
+    li.innerText = a;
+    list.appendChild(li);
+});
+</script>
+
+</body>
+</html>

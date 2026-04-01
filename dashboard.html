@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>ElderCare Dashboard</h1>
+
+<div class="card">🚶 Walk<br><span id="steps">0</span></div>
+<div class="card">😴 Sleep<br><span id="sleep">0</span></div>
+<div class="card">💓 SpO2<br><span id="spo2">0</span></div>
+<div class="card">💧 Water<br><span id="water">0</span></div>
+
+<h2 id="status">Status</h2>
+<h3 id="score">Risk Score</h3>
+
+<button onclick="updateData()">Analyze</button>
+<button onclick="window.location='alerts.html'">Alerts</button>
+<button onclick="window.location='reports.html'">Reports</button>
+
+<script src="script.js"></script>
+
+</body>
+</html>
